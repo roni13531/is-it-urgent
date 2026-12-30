@@ -37,3 +37,20 @@ STEP 3 - Write a short README.md: what this is, the files, how to run it. Do not
 STEP 4 - Scan for secrets, show me the list of files, then commit and push to main.
 
 At the end, tell me briefly in Hebrew what you built, what you checked, and the Colab link.
+
+## Prompt 2
+
+The bonus cell (experiment "by-hand") was written with Claude in chat and pasted into Colab.
+
+I ran the notebook in Colab, and I added one bonus cell at the end (experiment "by-hand"). Now save the results in the is-it-urgent repo.
+
+1. In ~/Downloads find the newest is_it_urgent*.ipynb. It must contain outputs with genesis 10/16 and 12/16, and by-hand 12/16 and 14/16. If it doesn't, stop and tell me. Use it to replace is-it-urgent.ipynb in the repo. Keep all outputs exactly as they are, and don't run anything again.
+2. Before the last code cell add a short markdown cell: "## 12. Bonus: one round by hand", saying that we add one of Ruth's rules (water close to electricity) to the prompt, that genesis_prompt.txt does not change, and that we compare the result with genesis. Remove empty cells at the end, if there are any.
+3. Copy findings.md and langsmith-experiments.png from ~/Downloads to the repo root, unchanged.
+4. Check that the scores in findings.md are the same as in the notebook outputs.
+5. Update README.md: list the new files and add a small table with the scores of the three experiments.
+6. Add this message, word for word, to the end of prompt.md under the title "Prompt 2". Add one line saying that the bonus cell was written with Claude in chat and pasted into Colab.
+7. Check that genesis_prompt.txt and messages.csv did not change, that no holdout message appears in the notebook outputs (check with code, without printing them), and that there are no secrets in the files, the outputs or the Git history.
+8. Show me the list of files, then commit and push to main.
+
+At the end, tell me briefly in Hebrew what you did and what you checked.
